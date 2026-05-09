@@ -1,0 +1,94 @@
+#textarea{
+        height: 51px;
+    border: 2px solid rgb(248, 241, 241);
+    border-radius: 5px;
+    font-size: 25px;
+    width: 214px;
+}
+
+.butt{
+    padding: 10px;
+    margin: 9px;
+    border-radius: 50%;
+    border:2px solid black;
+}
+.butt.numb:hover{
+    background-color: grey;
+    font-weight: bold;
+}
+.butt.diff:hover{
+    background-color: rgb(238, 58, 4);
+    font-weight: bold;
+}
+.butt.zero:hover{
+    background-color: aliceblue;
+    font-weight: bold;
+}
+.allclear{
+    width: 40px;
+    background: orange ;
+}
+.clear{
+    width: 40px;
+    background: orange;
+}
+.percent{
+    width: 40px;
+    background: orange;
+}
+.divide{
+    width: 40px;
+    background: orange;
+}
+.seven{
+    width: 40px;
+}
+.eight{
+    width: 40px;
+}
+.nine{
+    width: 40px;
+}
+.multiply{
+    width: 40px;
+    background: orange;
+}
+.four{
+    width: 40px;
+}
+.five{
+    width: 40px;
+}
+.six{
+    width: 40px;
+}
+.subtract{
+    width: 40px;
+    background: orange;
+}
+.one{
+    width: 40px;
+}
+.two{
+    width: 40px;
+}
+.three{
+    width: 40px;
+}
+.addition{
+    width: 40px;
+    background: orange;
+}
+.zero{
+        width: 102px;
+    border-radius: 8px;
+    padding-left: 20px;
+    background: grey;
+}
+.dot{
+    width: 40px;
+}
+.equals{
+    width: 40px;
+    background: orange;
+}
